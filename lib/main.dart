@@ -1,156 +1,421 @@
 import 'package:flutter/material.dart';
 
 void main() {
-  runApp( MyApp());
-}
+  runApp(MaterialApp(
+    home: Scaffold(
+      appBar: AppBar(
+        title: Text("Restaurant Menu"),
+        backgroundColor: Colors.orange,
+        centerTitle: false,
+      ),
+      body: ListView(
+        children: [
+          Container(
+        decoration: BoxDecoration(
+          color: Colors.white,
+          borderRadius: BorderRadius.circular(10),
+          boxShadow: [
+            BoxShadow(
+              spreadRadius: 2,
+              blurRadius:10,
+              offset:Offset(0,5),
+              color: Colors.black26),
 
-class MyApp extends StatefulWidget {
-   MyApp({super.key});
-
-  @override
-  State<MyApp> createState() => _MainAppState();
-}
-
-class _MainAppState extends State<MyApp> {
-   double size =0;
-
-   String inputvalue = "";
-   String Calculatedvalue = "";
-   String operator = "";
-
-  @override
-  Widget build(BuildContext context) {
-
-     size =MediaQuery.of(context).size.width / 15;
-
-
-   
-
-
-
-    return  MaterialApp(
-      home: Scaffold(
-        backgroundColor: Colors.black,
-        body: Column(
+             ],
+        ),
+        height: 90,
+        width: double.infinity,
+        margin: EdgeInsets.all(10),
+        padding:EdgeInsets.all(10),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Container(
-              alignment: Alignment.bottomRight,
-              child: Text(
-                inputvalue,
-                style: TextStyle(color: Colors.white,fontSize: 100),
-              ),
+            Text("Chicken Noodels",
+            style: TextStyle(fontSize: 18,fontWeight: FontWeight.bold),
             ),
-            Column(
-              children: [
-                Row(
-                  children: [
-                    calcButton("7",Colors.white38),
-                    calcButton("8",Colors.white38),
-                    calcButton("9",Colors.white38),
-                    calcButton("/",Colors.orange),
-                    
+            
+            Text("Delicious chicken noodels with spices"),
+            Text("29.05", style: TextStyle(fontWeight: FontWeight.bold)),
 
-                  ],
-                ),
-                Row(
-                  children: [
-                    calcButton("4",Colors.white38),
-                    calcButton("5",Colors.white38),
-                    calcButton("6",Colors.white38),
-                    calcButton("*",Colors.orange),
-                    
-
-                  ],
-                ),
-                Row(
-                  children: [
-                    calcButton("1",Colors.white38),
-                    calcButton("2",Colors.white38),
-                    calcButton("3",Colors.white38),
-                    calcButton("-",Colors.orange),
-                    
-
-                  ],
-                ),
-                Row(
-                  children: [
-                    calcButton("0",Colors.white38),
-                    calcButton(".",Colors.white38),
-                    calcButton("=",Colors.orange),
-                    calcButton("+",Colors.orange),
-                    
-
-                  ],
-                )
-              ],
-            ),
-            calcButton("Clear",Colors.black)
           ],
         ),
       ),
-    );
-  }
+      Container(
+        decoration: BoxDecoration(
+          color: Colors.white,
+          borderRadius: BorderRadius.circular(10),
+          boxShadow: [
+            BoxShadow(
+              spreadRadius: 2,
+              blurRadius:10,
+              offset:Offset(0,5),
+              color: Colors.black26),
 
-  Widget calcButton(String text,Color bgColor){
-    return InkWell(
-      onTap: (){
-        if(text == "Clear"){
-          setState(() {
-            inputvalue ="";
-            Calculatedvalue ="";
-            operator ="";
-          });
-        }
-        else if(text == "+" || text == "-" || text == "*" || text == "/"){
-          setState(() {
-            operator = text;
-            Calculatedvalue = inputvalue;
-            inputvalue = "";
-          });
-        }
-        else if(text == "="){
-          setState(() {
+             ],
+        ),
+        height: 90,
+        width: double.infinity,
+        margin: EdgeInsets.all(10),
+        padding:EdgeInsets.all(10),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text("Chicken Noodels",
+            style: TextStyle(fontSize: 18,fontWeight: FontWeight.bold),
+            ),
+            
+            Text("Delicious chicken noodels with spices"),
+            Text("29.05", style: TextStyle(fontWeight: FontWeight.bold)),
 
-            double calc =double.parse(Calculatedvalue);
-            double input =double.parse(inputvalue);
+          ],
+        ),
+      ),
+      Container(
+        decoration: BoxDecoration(
+          color: Colors.white,
+          borderRadius: BorderRadius.circular(10),
+          boxShadow: [
+            BoxShadow(
+              spreadRadius: 2,
+              blurRadius:10,
+              offset:Offset(0,5),
+              color: Colors.black26),
 
-            if (operator == "+"){
-              inputvalue = (calc +input).toString();
-            }
-            else if (operator == "-"){
-              inputvalue = (calc -input).toString();
-            }
-            else if (operator == "*"){
-              inputvalue = (calc *input).toString();
-            }
-            else if (operator == "/"){
-              inputvalue = (calc /input).toString();
-            }
-          });
-        }
-        else{
-          setState(() {
-          inputvalue = inputvalue + text;
-          
-        });
+             ],
+        ),
+        height: 90,
+        width: double.infinity,
+        margin: EdgeInsets.all(10),
+        padding:EdgeInsets.all(10),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text("Chicken Noodels",
+            style: TextStyle(fontSize: 18,fontWeight: FontWeight.bold),
+            ),
+            
+            Text("Delicious chicken noodels with spices"),
+            Text("29.05", style: TextStyle(fontWeight: FontWeight.bold)),
 
-        }
-        
-      },
-      child: Container(
-                        decoration: BoxDecoration(
-                          color: bgColor,
-                          borderRadius: BorderRadius.circular(100),
-                        ),
-                        margin: EdgeInsets.all(10),
-                        height: size,
-                        width: size,
-                        alignment: Alignment.center,
-                        child:  Text(
-                          text, 
-                          style: TextStyle(color: Colors.white,fontSize: 30),
-                          ),
-                      ),
-    );
-  }
+          ],
+        ),
+      ),
+      Container(
+        decoration: BoxDecoration(
+          color: Colors.white,
+          borderRadius: BorderRadius.circular(10),
+          boxShadow: [
+            BoxShadow(
+              spreadRadius: 2,
+              blurRadius:10,
+              offset:Offset(0,5),
+              color: Colors.black26),
+
+             ],
+        ),
+        height: 90,
+        width: double.infinity,
+        margin: EdgeInsets.all(10),
+        padding:EdgeInsets.all(10),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text("Chicken Noodels",
+            style: TextStyle(fontSize: 18,fontWeight: FontWeight.bold),
+            ),
+            
+            Text("Delicious chicken noodels with spices"),
+            Text("29.05", style: TextStyle(fontWeight: FontWeight.bold)),
+
+          ],
+        ),
+      ),
+      Container(
+        decoration: BoxDecoration(
+          color: Colors.white,
+          borderRadius: BorderRadius.circular(10),
+          boxShadow: [
+            BoxShadow(
+              spreadRadius: 2,
+              blurRadius:10,
+              offset:Offset(0,5),
+              color: Colors.black26),
+
+             ],
+        ),
+        height: 90,
+        width: double.infinity,
+        margin: EdgeInsets.all(10),
+        padding:EdgeInsets.all(10),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text("Chicken Noodels",
+            style: TextStyle(fontSize: 18,fontWeight: FontWeight.bold),
+            ),
+            
+            Text("Delicious chicken noodels with spices"),
+            Text("29.05", style: TextStyle(fontWeight: FontWeight.bold)),
+
+          ],
+        ),
+      ),
+      Container(
+        decoration: BoxDecoration(
+          color: Colors.white,
+          borderRadius: BorderRadius.circular(10),
+          boxShadow: [
+            BoxShadow(
+              spreadRadius: 2,
+              blurRadius:10,
+              offset:Offset(0,5),
+              color: Colors.black26),
+
+             ],
+        ),
+        height: 90,
+        width: double.infinity,
+        margin: EdgeInsets.all(10),
+        padding:EdgeInsets.all(10),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text("Chicken Noodels",
+            style: TextStyle(fontSize: 18,fontWeight: FontWeight.bold),
+            ),
+            
+            Text("Delicious chicken noodels with spices"),
+            Text("29.05", style: TextStyle(fontWeight: FontWeight.bold)),
+
+          ],
+        ),
+      ),
+      Container(
+        decoration: BoxDecoration(
+          color: Colors.white,
+          borderRadius: BorderRadius.circular(10),
+          boxShadow: [
+            BoxShadow(
+              spreadRadius: 2,
+              blurRadius:10,
+              offset:Offset(0,5),
+              color: Colors.black26),
+
+             ],
+        ),
+        height: 90,
+        width: double.infinity,
+        margin: EdgeInsets.all(10),
+        padding:EdgeInsets.all(10),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text("Chicken Noodels",
+            style: TextStyle(fontSize: 18,fontWeight: FontWeight.bold),
+            ),
+            
+            Text("Delicious chicken noodels with spices"),
+            Text("29.05", style: TextStyle(fontWeight: FontWeight.bold)),
+
+          ],
+        ),
+      ),
+      Container(
+        decoration: BoxDecoration(
+          color: Colors.white,
+          borderRadius: BorderRadius.circular(10),
+          boxShadow: [
+            BoxShadow(
+              spreadRadius: 2,
+              blurRadius:10,
+              offset:Offset(0,5),
+              color: Colors.black26),
+
+             ],
+        ),
+        height: 90,
+        width: double.infinity,
+        margin: EdgeInsets.all(10),
+        padding:EdgeInsets.all(10),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text("Chicken Noodels",
+            style: TextStyle(fontSize: 18,fontWeight: FontWeight.bold),
+            ),
+            
+            Text("Delicious chicken noodels with spices"),
+            Text("29.05", style: TextStyle(fontWeight: FontWeight.bold)),
+
+          ],
+        ),
+      ),
+      Container(
+        decoration: BoxDecoration(
+          color: Colors.white,
+          borderRadius: BorderRadius.circular(10),
+          boxShadow: [
+            BoxShadow(
+              spreadRadius: 2,
+              blurRadius:10,
+              offset:Offset(0,5),
+              color: Colors.black26),
+
+             ],
+        ),
+        height: 90,
+        width: double.infinity,
+        margin: EdgeInsets.all(10),
+        padding:EdgeInsets.all(10),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text("Chicken Noodels",
+            style: TextStyle(fontSize: 18,fontWeight: FontWeight.bold),
+            ),
+            
+            Text("Delicious chicken noodels with spices"),
+            Text("29.05", style: TextStyle(fontWeight: FontWeight.bold)),
+
+          ],
+        ),
+      ),
+      Container(
+        decoration: BoxDecoration(
+          color: Colors.white,
+          borderRadius: BorderRadius.circular(10),
+          boxShadow: [
+            BoxShadow(
+              spreadRadius: 2,
+              blurRadius:10,
+              offset:Offset(0,5),
+              color: Colors.black26),
+
+             ],
+        ),
+        height: 90,
+        width: double.infinity,
+        margin: EdgeInsets.all(10),
+        padding:EdgeInsets.all(10),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text("Chicken Noodels",
+            style: TextStyle(fontSize: 18,fontWeight: FontWeight.bold),
+            ),
+            
+            Text("Delicious chicken noodels with spices"),
+            Text("29.05", style: TextStyle(fontWeight: FontWeight.bold)),
+
+          ],
+        ),
+      ),
+      Container(
+        decoration: BoxDecoration(
+          color: Colors.white,
+          borderRadius: BorderRadius.circular(10),
+          boxShadow: [
+            BoxShadow(
+              spreadRadius: 2,
+              blurRadius:10,
+              offset:Offset(0,5),
+              color: Colors.black26),
+
+             ],
+        ),
+        height: 90,
+        width: double.infinity,
+        margin: EdgeInsets.all(10),
+        padding:EdgeInsets.all(10),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text("Chicken Noodels",
+            style: TextStyle(fontSize: 18,fontWeight: FontWeight.bold),
+            ),
+            
+            Text("Delicious chicken noodels with spices"),
+            Text("29.05", style: TextStyle(fontWeight: FontWeight.bold)),
+
+          ],
+        ),
+      ),
+      Container(
+        decoration: BoxDecoration(
+          color: Colors.white,
+          borderRadius: BorderRadius.circular(10),
+          boxShadow: [
+            BoxShadow(
+              spreadRadius: 2,
+              blurRadius:10,
+              offset:Offset(0,5),
+              color: Colors.black26),
+
+             ],
+        ),
+        height: 90,
+        width: double.infinity,
+        margin: EdgeInsets.all(10),
+        padding:EdgeInsets.all(10),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text("Chicken Noodels",
+            style: TextStyle(fontSize: 18,fontWeight: FontWeight.bold),
+            ),
+            
+            Text("Delicious chicken noodels with spices"),
+            Text("29.05", style: TextStyle(fontWeight: FontWeight.bold)),
+
+          ],
+        ),
+      ),
+      Container(
+        decoration: BoxDecoration(
+          color: Colors.white,
+          borderRadius: BorderRadius.circular(10),
+          boxShadow: [
+            BoxShadow(
+              spreadRadius: 2,
+              blurRadius:10,
+              offset:Offset(0,5),
+              color: Colors.black26),
+
+             ],
+        ),
+        height: 90,
+        width: double.infinity,
+        margin: EdgeInsets.all(10),
+        padding:EdgeInsets.all(10),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text("Chicken Noodels",
+            style: TextStyle(fontSize: 18,fontWeight: FontWeight.bold),
+            ),
+            
+            Text("Delicious chicken noodels with spices"),
+            Text("29.05", style: TextStyle(fontWeight: FontWeight.bold)),
+          ],
+        ),
+      ),
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+        ],
+
+      )
+    ),
+  ));
 }
+
